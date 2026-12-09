@@ -1,0 +1,6 @@
+{
+  "name": "Kedai Peralatan Gunting Rambut Semenyih",
+  "description": "Kedai peralatan gunting rambut profesional di Semenyih. Set gunting rambut profesional, mesin hair clipper, sikat karbon, dan kain alas berkualiti tinggi dalam gaya hitam dan emas yang elegan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
